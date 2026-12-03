@@ -49,7 +49,7 @@ German (mother tongue), English (fluent);
 
 ### Particularly known for...
 
-<!-- ...solving the MissingNo. riddle in the Pokémon versions Red and Blue for the Nintendo Game Boy. The Pokémon No. 000 (MissingNo.) was inspired by medical sonography during a pneumothorax examination, as there is the so-called Seashore-Sign in M-Mode in normal findings; [See hobby scientific article for my findings (written in German)](https://cranjah-hobbyist-research.myportfolio.com/the-missingno-mystery)  -->
+...solving the MissingNo. riddle in the Pokémon versions Red and Blue for the Nintendo Game Boy. The Pokémon No. 000 (MissingNo.) was inspired by medical sonography during a pneumothorax examination, as there is the so-called Seashore-Sign in M-Mode in normal findings; [See hobby scientific article for my findings (written in German)](https://cranjah-hobbyist-research.myportfolio.com/the-missingno-mystery)
 
 ...writing a first-of-its-kind academic paper about the mechanics and effects of Pokémon TCG Pocket as example of a gacha game. In my literature research about gacha games, I povide insights to the effects of one of the most impactful mobile games of the years 2024 / 2025; [See hobby scientific article for my findings (written in German)](https://github.com/Cranjah/Cranjah/tree/main/documents)
 
